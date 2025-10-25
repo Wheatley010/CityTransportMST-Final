@@ -1,0 +1,114 @@
+[
+  {
+    "graph_id": 1,
+    "input_stats": {
+      "vertices": 5,
+      "edges": 7
+    },
+    "prim": {
+      "execution_time_ms": 3.0339,
+      "operations_count": 9,
+      "mst_edges": [
+        {
+          "weight": 3,
+          "from": "A",
+          "to": "C"
+        },
+        {
+          "weight": 2,
+          "from": "C",
+          "to": "B"
+        },
+        {
+          "weight": 5,
+          "from": "B",
+          "to": "D"
+        },
+        {
+          "weight": 6,
+          "from": "D",
+          "to": "E"
+        }
+      ],
+      "total_cost": 16
+    },
+    "kruskal": {
+      "execution_time_ms": 1.0418,
+      "operations_count": 7,
+      "mst_edges": [
+        {
+          "weight": 2,
+          "from": "B",
+          "to": "C"
+        },
+        {
+          "weight": 3,
+          "from": "A",
+          "to": "C"
+        },
+        {
+          "weight": 5,
+          "from": "B",
+          "to": "D"
+        },
+        {
+          "weight": 6,
+          "from": "D",
+          "to": "E"
+        }
+      ],
+      "total_cost": 16
+    }
+  },
+  {
+    "graph_id": 2,
+    "input_stats": {
+      "vertices": 4,
+      "edges": 5
+    },
+    "prim": {
+      "execution_time_ms": 0.0932,
+      "operations_count": 5,
+      "mst_edges": [
+        {
+          "weight": 1,
+          "from": "A",
+          "to": "B"
+        },
+        {
+          "weight": 2,
+          "from": "B",
+          "to": "C"
+        },
+        {
+          "weight": 3,
+          "from": "C",
+          "to": "D"
+        }
+      ],
+      "total_cost": 6
+    },
+    "kruskal": {
+      "execution_time_ms": 0.048,
+      "operations_count": 5,
+      "mst_edges": [
+        {
+          "weight": 1,
+          "from": "A",
+          "to": "B"
+        },
+        {
+          "weight": 2,
+          "from": "B",
+          "to": "C"
+        },
+        {
+          "weight": 3,
+          "from": "C",
+          "to": "D"
+        }
+      ],
+      "total_cost": 6
+    }
+  }
+]
